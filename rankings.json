@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "models": [
     {
       "id": "Claude Opus 4.6",
@@ -19,7 +19,7 @@
       "arenaRanks": {
         "overall": 13,
         "text": 12.0,
-        "coding": 66,
+        "coding": 67,
         "image": null,
         "agent": null
       },
@@ -49,7 +49,7 @@
       "arenaRanks": {
         "overall": 14,
         "text": 20.0,
-        "coding": 59,
+        "coding": 60,
         "image": null,
         "agent": null
       },
@@ -79,9 +79,9 @@
       "arenaRanks": {
         "overall": 23,
         "text": 22.0,
-        "coding": 94,
+        "coding": 95,
         "image": null,
-        "agent": 58
+        "agent": 55
       },
       "prevRanks": {
         "overall": 3,
@@ -169,7 +169,7 @@
       "arenaRanks": {
         "overall": 34,
         "text": 21.0,
-        "coding": 79,
+        "coding": 80,
         "image": null,
         "agent": null
       },
@@ -199,7 +199,7 @@
       "arenaRanks": {
         "overall": 44,
         "text": 51.0,
-        "coding": 67,
+        "coding": 68,
         "image": null,
         "agent": null
       },
@@ -259,7 +259,7 @@
       "arenaRanks": {
         "overall": 50,
         "text": 40.0,
-        "coding": 97,
+        "coding": 98,
         "image": null,
         "agent": null
       },
@@ -289,7 +289,7 @@
       "arenaRanks": {
         "overall": 52,
         "text": 47.0,
-        "coding": 69,
+        "coding": 71,
         "image": null,
         "agent": null
       },
@@ -319,7 +319,7 @@
       "arenaRanks": {
         "overall": 67,
         "text": 78.0,
-        "coding": 64,
+        "coding": 65,
         "image": null,
         "agent": 31
       },
@@ -349,7 +349,7 @@
       "arenaRanks": {
         "overall": 118,
         "text": 135.0,
-        "coding": 151,
+        "coding": 152,
         "image": null,
         "agent": null
       },
@@ -379,7 +379,7 @@
       "arenaRanks": {
         "overall": 154,
         "text": 169.0,
-        "coding": 141,
+        "coding": 142,
         "image": null,
         "agent": null
       },
@@ -403,7 +403,7 @@
         "overall": null,
         "text": null,
         "coding": null,
-        "image": 1382,
+        "image": 1381,
         "agent": null
       },
       "arenaRanks": {
@@ -440,7 +440,7 @@
         "overall": null,
         "text": null,
         "coding": null,
-        "image": 40,
+        "image": 41,
         "agent": null
       },
       "prevRanks": {
@@ -470,7 +470,7 @@
         "overall": null,
         "text": null,
         "coding": null,
-        "image": 41,
+        "image": 42,
         "agent": null
       },
       "prevRanks": {

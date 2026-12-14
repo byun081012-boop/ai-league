@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "models": [
     {
       "id": "Claude Opus 4.6",
@@ -19,7 +19,7 @@
       "arenaRanks": {
         "overall": 13,
         "text": 12.0,
-        "coding": 68,
+        "coding": 70,
         "image": null,
         "agent": null
       },
@@ -49,7 +49,7 @@
       "arenaRanks": {
         "overall": 14,
         "text": 20.0,
-        "coding": 61,
+        "coding": 64,
         "image": null,
         "agent": null
       },
@@ -79,7 +79,7 @@
       "arenaRanks": {
         "overall": 23,
         "text": 22.0,
-        "coding": 96,
+        "coding": 98,
         "image": null,
         "agent": 57
       },
@@ -169,7 +169,7 @@
       "arenaRanks": {
         "overall": 34,
         "text": 21.0,
-        "coding": 81,
+        "coding": 83,
         "image": null,
         "agent": null
       },
@@ -199,7 +199,7 @@
       "arenaRanks": {
         "overall": 44,
         "text": 51.0,
-        "coding": 69,
+        "coding": 71,
         "image": null,
         "agent": null
       },
@@ -259,7 +259,7 @@
       "arenaRanks": {
         "overall": 50,
         "text": 40.0,
-        "coding": 99,
+        "coding": 101,
         "image": null,
         "agent": null
       },
@@ -289,7 +289,7 @@
       "arenaRanks": {
         "overall": 52,
         "text": 47.0,
-        "coding": 72,
+        "coding": 74,
         "image": null,
         "agent": null
       },
@@ -319,7 +319,7 @@
       "arenaRanks": {
         "overall": 67,
         "text": 78.0,
-        "coding": 66,
+        "coding": 68,
         "image": null,
         "agent": 32
       },
@@ -349,7 +349,7 @@
       "arenaRanks": {
         "overall": 118,
         "text": 135.0,
-        "coding": 153,
+        "coding": 155,
         "image": null,
         "agent": null
       },
@@ -379,7 +379,7 @@
       "arenaRanks": {
         "overall": 154,
         "text": 169.0,
-        "coding": 143,
+        "coding": 145,
         "image": null,
         "agent": null
       },

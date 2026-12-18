@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "models": [
     {
       "id": "Claude Opus 4.6",
@@ -403,7 +403,7 @@
         "overall": null,
         "text": null,
         "coding": null,
-        "image": 1381,
+        "image": 1380,
         "agent": null
       },
       "arenaRanks": {
@@ -440,7 +440,7 @@
         "overall": null,
         "text": null,
         "coding": null,
-        "image": 41,
+        "image": 42,
         "agent": null
       },
       "prevRanks": {
@@ -470,7 +470,7 @@
         "overall": null,
         "text": null,
         "coding": null,
-        "image": 42,
+        "image": 43,
         "agent": null
       },
       "prevRanks": {
@@ -500,7 +500,7 @@
         "overall": null,
         "text": null,
         "coding": null,
-        "image": 55,
+        "image": 56,
         "agent": null
       },
       "prevRanks": {

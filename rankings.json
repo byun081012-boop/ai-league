@@ -18,8 +18,8 @@
       },
       "arenaRanks": {
         "overall": 13,
-        "text": 13.0,
-        "coding": 73,
+        "text": 14.0,
+        "coding": 74,
         "image": null,
         "agent": null
       },
@@ -48,8 +48,8 @@
       },
       "arenaRanks": {
         "overall": 17,
-        "text": 21.0,
-        "coding": 66,
+        "text": 22.0,
+        "coding": 68,
         "image": null,
         "agent": null
       },
@@ -77,11 +77,11 @@
         "agent": 0
       },
       "arenaRanks": {
-        "overall": 24,
-        "text": 24.0,
-        "coding": 100,
+        "overall": 25,
+        "text": 25.0,
+        "coding": 102,
         "image": null,
-        "agent": 61
+        "agent": 64
       },
       "prevRanks": {
         "overall": 3,
@@ -101,17 +101,17 @@
       "access": "유료 · Pro",
       "scores": {
         "overall": 1485,
-        "text": 1458,
+        "text": 1457,
         "coding": null,
         "image": null,
         "agent": 0
       },
       "arenaRanks": {
-        "overall": 26,
-        "text": 49.0,
+        "overall": 27,
+        "text": 50.0,
         "coding": null,
         "image": null,
-        "agent": 28
+        "agent": 30
       },
       "prevRanks": {
         "overall": 4,
@@ -137,8 +137,8 @@
         "agent": null
       },
       "arenaRanks": {
-        "overall": 33,
-        "text": 34.0,
+        "overall": 34,
+        "text": 35.0,
         "coding": null,
         "image": null,
         "agent": null
@@ -167,9 +167,9 @@
         "agent": null
       },
       "arenaRanks": {
-        "overall": 35,
-        "text": 22.0,
-        "coding": 85,
+        "overall": 36,
+        "text": 23.0,
+        "coding": 87,
         "image": null,
         "agent": null
       },
@@ -198,8 +198,8 @@
       },
       "arenaRanks": {
         "overall": 46,
-        "text": 52.0,
-        "coding": 72,
+        "text": 53.0,
+        "coding": 75,
         "image": null,
         "agent": null
       },
@@ -220,15 +220,15 @@
       "free": true,
       "access": "무료 · 제한적 이용",
       "scores": {
-        "overall": 1473,
+        "overall": 1474,
         "text": 1419,
         "coding": null,
         "image": null,
         "agent": null
       },
       "arenaRanks": {
-        "overall": 48,
-        "text": 126.0,
+        "overall": 49,
+        "text": 127.0,
         "coding": null,
         "image": null,
         "agent": null
@@ -257,9 +257,9 @@
         "agent": null
       },
       "arenaRanks": {
-        "overall": 50,
+        "overall": 52,
         "text": 42.0,
-        "coding": 103,
+        "coding": 105,
         "image": null,
         "agent": null
       },
@@ -287,9 +287,9 @@
         "agent": null
       },
       "arenaRanks": {
-        "overall": 52,
-        "text": 47.0,
-        "coding": 76,
+        "overall": 54,
+        "text": 48.0,
+        "coding": 78,
         "image": null,
         "agent": null
       },
@@ -319,9 +319,9 @@
       "arenaRanks": {
         "overall": 68,
         "text": 82.0,
-        "coding": 70,
+        "coding": 72,
         "image": null,
-        "agent": 40
+        "agent": 45
       },
       "prevRanks": {
         "overall": 11,
@@ -347,9 +347,9 @@
         "agent": null
       },
       "arenaRanks": {
-        "overall": 119,
-        "text": 138.0,
-        "coding": 157,
+        "overall": 120,
+        "text": 139.0,
+        "coding": 159,
         "image": null,
         "agent": null
       },
@@ -377,9 +377,9 @@
         "agent": null
       },
       "arenaRanks": {
-        "overall": 157,
-        "text": 172.0,
-        "coding": 147,
+        "overall": 158,
+        "text": 173.0,
+        "coding": 149,
         "image": null,
         "agent": null
       },

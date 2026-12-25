@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "models": [
     {
       "id": "Claude Opus 4.6",
@@ -19,7 +19,7 @@
       "arenaRanks": {
         "overall": 15,
         "text": 14.0,
-        "coding": 77,
+        "coding": 79,
         "image": null,
         "agent": null
       },
@@ -79,9 +79,9 @@
       "arenaRanks": {
         "overall": 25,
         "text": 24.0,
-        "coding": 105,
+        "coding": 106,
         "image": null,
-        "agent": 68
+        "agent": 69
       },
       "prevRanks": {
         "overall": 3,
@@ -108,10 +108,10 @@
       },
       "arenaRanks": {
         "overall": 27,
-        "text": 50.0,
+        "text": 49.0,
         "coding": null,
         "image": null,
-        "agent": 31
+        "agent": 32
       },
       "prevRanks": {
         "overall": 4,
@@ -137,8 +137,8 @@
         "agent": null
       },
       "arenaRanks": {
-        "overall": 34,
-        "text": 34.0,
+        "overall": 33,
+        "text": 35.0,
         "coding": null,
         "image": null,
         "agent": null
@@ -162,14 +162,14 @@
       "scores": {
         "overall": 1478,
         "text": 1483,
-        "coding": 1500,
+        "coding": 1499,
         "image": null,
         "agent": null
       },
       "arenaRanks": {
         "overall": 36,
         "text": 23.0,
-        "coding": 90,
+        "coding": 91,
         "image": null,
         "agent": null
       },
@@ -198,7 +198,7 @@
       },
       "arenaRanks": {
         "overall": 47,
-        "text": 53.0,
+        "text": 54.0,
         "coding": 78,
         "image": null,
         "agent": null
@@ -220,15 +220,15 @@
       "free": true,
       "access": "무료 · 제한적 이용",
       "scores": {
-        "overall": 1473,
-        "text": 1419,
+        "overall": 1474,
+        "text": 1420,
         "coding": null,
         "image": null,
         "agent": null
       },
       "arenaRanks": {
-        "overall": 51,
-        "text": 126.0,
+        "overall": 48,
+        "text": 127.0,
         "coding": null,
         "image": null,
         "agent": null
@@ -257,9 +257,9 @@
         "agent": null
       },
       "arenaRanks": {
-        "overall": 52,
+        "overall": 51,
         "text": 42.0,
-        "coding": 108,
+        "coding": 109,
         "image": null,
         "agent": null
       },
@@ -288,8 +288,8 @@
       },
       "arenaRanks": {
         "overall": 54,
-        "text": 48.0,
-        "coding": 80,
+        "text": 47.0,
+        "coding": 81,
         "image": null,
         "agent": null
       },
@@ -318,10 +318,10 @@
       },
       "arenaRanks": {
         "overall": 68,
-        "text": 82.0,
-        "coding": 75,
+        "text": 83.0,
+        "coding": 76,
         "image": null,
-        "agent": 45
+        "agent": 47
       },
       "prevRanks": {
         "overall": 11,
@@ -347,9 +347,9 @@
         "agent": null
       },
       "arenaRanks": {
-        "overall": 121,
-        "text": 139.0,
-        "coding": 162,
+        "overall": 122,
+        "text": 140.0,
+        "coding": 163,
         "image": null,
         "agent": null
       },
@@ -377,9 +377,9 @@
         "agent": null
       },
       "arenaRanks": {
-        "overall": 160,
-        "text": 174.0,
-        "coding": 152,
+        "overall": 161,
+        "text": 175.0,
+        "coding": 153,
         "image": null,
         "agent": null
       },
